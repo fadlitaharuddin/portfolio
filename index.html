@@ -129,19 +129,23 @@
     
 
     <!-- Trunk WebAssembly Rust Integration -->
-    <link rel="rust" data-wasm-opt="z" />
-<link rel="modulepreload" href="/it-support-portfolio-3ad9a0ca9bb8db25.js" crossorigin="anonymous" integrity="sha384-20sj8P2Zr//Dhdzo0uBlGYLp5558Hpqho79dKgCCidw5sDheSbTKepQSI8BA7L14"><link rel="preload" href="/it-support-portfolio-c3425a61473b0e71_bg.wasm" crossorigin="anonymous" integrity="sha384-O49AQE1QRC1o/fDzcYg5gQW91PG300bQhQKY9HYyxtuDKBjUI2Pn4tOh6Adv4b9+" as="fetch" type="application/wasm"></head>
+    <!-- Brand Favicon & Static Assets -->
+<link rel="icon" href="logo-497526524341d204.svg" integrity="sha384-Q5PXba+qxtCrQgYAwiEY5YGM6/Zpe2UZLCJdNmvwY0AonMyF2FPN2uhHi8X1Xu2R"/>
+
+<!-- Trunk WebAssembly Rust Integration -->
+<link rel="rust" data-wasm-opt="z" />
+<link rel="modulepreload" href="it-support-portfolio-3ad9a0ca9bb8db25.js" crossorigin="anonymous" integrity="sha384-20sj8P2Zr//Dhdzo0uBlGYLp5558Hpqho79dKgCCidw5sDheSbTKepQSI8BA7L14">
+<link rel="preload" href="it-support-portfolio-c3425a61473b0e71_bg.wasm" crossorigin="anonymous" integrity="sha384-O49AQE1QRC1o/fDzcYg5gQW91PG300bQhQKY9HYyxtuDKBjUI2Pn4tOh6Adv4b9+" as="fetch" type="application/wasm">
+</head>
 <body class="bg-[#09090b] text-zinc-100 min-h-screen">
     <!-- Leptos Mount Point -->
 
 <script type="module">
-import init, * as bindings from '/it-support-portfolio-3ad9a0ca9bb8db25.js';
+import init, * as bindings from './it-support-portfolio-3ad9a0ca9bb8db25.js';
 
-const wasm = await init({ module_or_path: '/it-support-portfolio-c3425a61473b0e71_bg.wasm' });
-
+const wasm = await init({ module_or_path: './it-support-portfolio-c3425a61473b0e71_bg.wasm' });
 
 window.wasmBindings = bindings;
-
 
 dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
 
