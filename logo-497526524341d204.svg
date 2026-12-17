@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="ft-bg-grad" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#18181b" />
+      <stop offset="100%" stop-color="#09090b" />
+    </linearGradient>
+    <linearGradient id="ft-border-grad" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.75" />
+      <stop offset="50%" stop-color="#14b8a6" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.75" />
+    </linearGradient>
+    <linearGradient id="ft-accent-grad" x1="31" y1="19" x2="49" y2="45" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="55%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Rounded Tech Container -->
+  <rect x="4" y="4" width="56" height="56" rx="15" fill="url(#ft-bg-grad)" stroke="url(#ft-border-grad)" stroke-width="1.75" />
+
+  <!-- Subtle Corner Tech Node -->
+  <circle cx="49.5" cy="14.5" r="2.2" fill="#10b981" />
+
+  <!-- Letter F (Geometric with Parallel Chamfered Cut) -->
+  <path d="M15.5 21C15.5 19.8954 16.3954 19 17.5 19H30L27.5 24H20.5V29.5H28.5L26 34.5H20.5V43C20.5 44.1046 19.6046 45 18.5 45H17.5C16.3954 45 15.5 44.1046 15.5 43V21Z" fill="#F4F4F5" />
+
+  <!-- Letter T (Emerald to Cyan Gradient) -->
+  <path d="M33.5 19H46.5C47.6046 19 48.5 19.8954 48.5 21V22C48.5 23.1046 47.6046 24 46.5 24H42.5V43C42.5 44.1046 41.6046 45 40.5 45H39.5C38.3954 45 37.5 44.1046 37.5 43V24H31L33.5 19Z" fill="url(#ft-accent-grad)" />
+</svg>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portofolio Muh. Fadli Taharuddin - IT Support Officer (PT. Sumber Alfaria Trijaya, Tbk) dengan keahlian SQL, MySQL, Oracle, Python, PHP, WordPress, AppSheet, dan Ekstensi Browser.">
+    <title>Muh. Fadli Taharuddin — IT Support Officer | Portofolio</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans / Inter (Modern UI) & JetBrains Mono (Code Badges) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS Play CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        surface: {
+                            950: '#09090b',
+                            900: '#111115',
+                            850: '#18181f',
+                        },
+                        emerald: {
+                            400: '#34d399',
+                            500: '#10b981',
+                            600: '#059669',
+                        },
+                        cyan: {
+                            400: '#22d3ee',
+                            500: '#06b6d4',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        display: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
+                        mono: ['"JetBrains Mono"', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Modern Glassmorphism, Smooth Motion & Print Friendly Styling -->
+    <style>
+        html {
+            scroll-padding-top: 5.5rem;
+        }
+
+        body {
+            background-color: #09090b;
+            color: #f4f4f5;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        h1, h2, h3, .font-display {
+            font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+        }
+
+        /* Minimalist Glass Surface */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+        }
+
+        /* Ultra-subtle Radial Dot Pattern */
+        .bg-grid-pattern {
+            background-image: radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+            background-size: 32px 32px;
+        }
+
+        /* Smooth Fade Up Animation */
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .animate-fade-up {
+            animation: fadeUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #09090b;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #27272a;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #3f3f46;
+        }
+
+        /* Clean Print Mode when visitor saves/prints portfolio as PDF */
+        @media print {
+            header, footer, .no-print {
+                display: none !important;
+            }
+            body {
+                background: #ffffff !important;
+                color: #111827 !important;
+            }
+            section {
+                padding-top: 1.25rem !important;
+                padding-bottom: 1.25rem !important;
+                border-color: #e5e7eb !important;
+                background: #ffffff !important;
+            }
+        }
+    </style>
+
+    <!-- Brand Favicon & Static Assets -->
+    <link rel="icon" href="/logo-497526524341d204.svg" integrity="sha384-Q5PXba+qxtCrQgYAwiEY5YGM6/Zpe2UZLCJdNmvwY0AonMyF2FPN2uhHi8X1Xu2R"/>
+    
+
+    <!-- Trunk WebAssembly Rust Integration -->
+    <link rel="rust" data-wasm-opt="z" />
+<link rel="modulepreload" href="/it-support-portfolio-3ad9a0ca9bb8db25.js" crossorigin="anonymous" integrity="sha384-20sj8P2Zr//Dhdzo0uBlGYLp5558Hpqho79dKgCCidw5sDheSbTKepQSI8BA7L14"><link rel="preload" href="/it-support-portfolio-c3425a61473b0e71_bg.wasm" crossorigin="anonymous" integrity="sha384-O49AQE1QRC1o/fDzcYg5gQW91PG300bQhQKY9HYyxtuDKBjUI2Pn4tOh6Adv4b9+" as="fetch" type="application/wasm"></head>
+<body class="bg-[#09090b] text-zinc-100 min-h-screen">
+    <!-- Leptos Mount Point -->
+
+<script type="module">
+import init, * as bindings from '/it-support-portfolio-3ad9a0ca9bb8db25.js';
+
+const wasm = await init({ module_or_path: '/it-support-portfolio-c3425a61473b0e71_bg.wasm' });
+
+
+window.wasmBindings = bindings;
+
+
+dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
+
+</script></body>
+</html>
